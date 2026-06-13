@@ -1,0 +1,57 @@
+{
+  "name": "qr-unified",
+  "version": "1.0.0",
+  "description": "Unified QR code generation & scanning for every QR type — URL, WiFi, UPI, vCard, TOTP, Bitcoin, and 20+ more",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "jest --testPathPattern=tests --passWithNoTests",
+    "test:coverage": "jest --coverage",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "keywords": [
+    "qr",
+    "qrcode",
+    "qr-scan",
+    "qr-generate",
+    "wifi-qr",
+    "vcard-qr",
+    "upi",
+    "totp",
+    "typescript"
+  ],
+  "author": "Arsalaan Khan",
+  "license": "MIT",
+  "dependencies": {
+    "jimp": "^0.22.12",
+    "jsqr": "^1.4.0",
+    "qrcode": "^1.5.3"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.0",
+    "@types/node": "^20.0.0",
+    "@types/qrcode": "^1.5.6",
+    "jest": "^29.5.0",
+    "ts-jest": "^29.1.0",
+    "typescript": "^5.0.0"
+  },
+  "jest": {
+    "preset": "ts-jest",
+    "testEnvironment": "node",
+    "roots": [
+      "<rootDir>/tests"
+    ]
+  },
+  "engines": {
+    "node": ">=16"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/qr-unified"
+  }
+}
